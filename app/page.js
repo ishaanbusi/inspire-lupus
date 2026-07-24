@@ -80,7 +80,7 @@ const instagramPosts = [
 
 const advisoryBoard = [
   { name: "Dr. Amita Aggarwal", title: "Executive Director", inst: "AIIMS Bibinagar", img: "/images/amita.jpeg" },
-  { name: "Dr. Liza Rajasekhar", title: "Dean & Head of Dept.", inst: "NIMS, Hyderabad", img: "/images/liza.jpegg" },
+  { name: "Dr. Liza Rajasekhar", title: "Dean & Head of Dept.", inst: "NIMS, Hyderabad", img: "/images/liza.jpeg" },
   { name: "Dr. Vineeta Shobha", title: "Professor & Head of Dept.", inst: "St. John's, Bangalore", img: "/images/veneeta.jpeg" },
   { name: "Dr. Ranjan Gupta", title: "Associate Professor", inst: "AIIMS, New Delhi", img: "/images/ranjan.jpeg" },
   { name: "Dr. Anushka Prabhudesai", title: "Pediatric Rheumatologist", inst: "Mumbai", img: "/images/anushkaprabhudesai.jpeg" },

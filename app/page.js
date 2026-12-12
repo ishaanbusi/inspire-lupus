@@ -84,7 +84,7 @@ const advisoryBoard = [
   { name: "Dr. Vineeta Shobha", title: "Professor & Head of Dept.", inst: "St. John's, Bangalore", img: "/images/veneeta.jpeg" },
   { name: "Dr. Ranjan Gupta", title: "Associate Professor", inst: "AIIMS, New Delhi", img: "/images/ranjan.jpeg" },
   { name: "Dr. Anushka Prabhudesai", title: "Pediatric Rheumatologist", inst: "Mumbai", img: "/images/anushkaprabhudesai.jpeg" },
-  { name: "Mudita Shrivastava", title: "Founder", inst: "Inspire Lupus India", img: "/images/mudita-shrivastava.jpeg" },
+  { name: "Mudita Srivastava", title: "Founder", inst: "Inspire Lupus India", img: "/images/mudita-shrivastava.jpeg" },
 ];
 
 // ── X / Twitter Post Data ─────────────────────────────────────────────────────
@@ -453,7 +453,7 @@ export default function Home() {
           <div className="grid md:grid-cols-3 gap-8">
             {[
               {
-                title: 'Patient Support Program',
+                title: 'Lupus Patient Needs Assessment Survey',
                 description: 'Request support through our dedicated patient support program form.',
                 href: 'https://forms.gle/juUJLGW849RPDnLWA',
                 qr: '/Paitent-needs-form-QR.jpeg',

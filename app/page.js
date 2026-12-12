@@ -84,6 +84,7 @@ const advisoryBoard = [
   { name: "Dr. Vineeta Shobha", title: "Professor & Head of Dept.", inst: "St. John's, Bangalore", img: "/images/veneeta.jpeg" },
   { name: "Dr. Ranjan Gupta", title: "Associate Professor", inst: "AIIMS, New Delhi", img: "/images/ranjan.jpeg" },
   { name: "Dr. Anushka Prabhudesai", title: "Pediatric Rheumatologist", inst: "Mumbai", img: "/images/anushkaprabhudesai.jpeg" },
+  { name: "Mudita Shrivastava", title: "Founder", inst: "Inspire Lupus India", img: "/images/mudita-shrivastava.jpeg" },
 ];
 
 // ── X / Twitter Post Data ─────────────────────────────────────────────────────
@@ -169,7 +170,10 @@ export default function Home() {
           </p>
 
           <div className="mt-12 flex flex-col sm:flex-row items-center gap-6">
-            <button
+            <a
+              href="https://linktr.ee/inspirelupusindia"
+              target="_blank"
+              rel="noopener noreferrer"
               className="group relative text-white font-semibold px-8 py-4 rounded-full overflow-hidden flex items-center gap-2 shadow-xl transition-all"
               style={{ background: '#522E78', boxShadow: '0 8px 32px rgba(82,46,120,0.28)' }}
             >
@@ -179,7 +183,7 @@ export default function Home() {
                 className="absolute inset-0 translate-y-full group-hover:translate-y-0 transition-transform duration-300 ease-out z-0"
                 style={{ background: '#832DCE' }}
               />
-            </button>
+            </a>
             <button
               className="font-semibold px-8 py-4 flex items-center gap-2 transition-colors"
               style={{ color: '#522E78' }}
@@ -200,8 +204,8 @@ export default function Home() {
               <div className="aspect-[4/5] rounded-[3rem] md:rounded-[6rem] rounded-tr-3xl rounded-bl-3xl overflow-hidden relative z-10 shadow-2xl"
                 style={{ boxShadow: '0 32px 64px rgba(82,46,120,0.14)' }}>
                 <img
-                  src="/images/mudita-shrivastava.jpeg"
-                  alt="Doctor speaking with a patient"
+                  src="/images/amita.jpeg"
+                  alt="Dr. Amita Aggarwal"
                   className="w-full h-full object-cover"
                 />
               </div>
@@ -431,6 +435,69 @@ export default function Home() {
 </section>
 
 
+      {/* ── SUPPORT PROGRAMS ── */}
+      <section className="py-24 px-6 bg-gradient-to-b from-white to-[#FAF9FE]">
+        <div className="max-w-6xl mx-auto">
+          <div className="text-center mb-14">
+            <span className="text-sm font-bold tracking-[0.2em] uppercase" style={{ color: '#832DCE' }}>
+              Find the Support You Need
+            </span>
+            <h2 className="text-4xl md:text-5xl font-extrabold text-[#1F2A44] mt-3 mb-5">
+              Patient and Buddy Support Programs
+            </h2>
+            <p className="text-[#6B7280] text-lg max-w-2xl mx-auto">
+              Join our community support initiatives or reach us through our Linktree.
+            </p>
+          </div>
+
+          <div className="grid md:grid-cols-3 gap-8">
+            {[
+              {
+                title: 'Patient Support Program',
+                description: 'Request support through our dedicated patient support program form.',
+                href: 'https://forms.gle/juUJLGW849RPDnLWA',
+                qr: '/Paitent-needs-form-QR.jpeg',
+                action: 'Open Patient Form',
+              },
+              {
+                title: 'Buddy Support Program',
+                description: 'Connect with the buddy support program and become part of a caring network.',
+                href: 'https://docs.google.com/forms/d/1EDw6RKLfLvQYrCH3uoAGeiivNsY1cyK9WgXL_oXnnko',
+                qr: '/Buddy-program-form-QR.jpeg',
+                action: 'Open Buddy Form',
+              },
+              {
+                title: 'Linktree',
+                description: 'Find all Inspire Lupus India links, updates, and community resources in one place.',
+                href: 'https://linktr.ee/inspirelupusindia',
+                qr: '/Linktree-QR.jpeg',
+                action: 'Visit Linktree',
+              },
+            ].map(card => (
+              <div
+                key={card.title}
+                className="rounded-[2rem] bg-white p-7 text-center border border-[#522E78]/10 shadow-lg"
+              >
+                <h3 className="text-2xl font-bold text-[#1F2A44] mb-3">{card.title}</h3>
+                <p className="text-[#6B7280] leading-relaxed min-h-[72px]">{card.description}</p>
+                <div className="mx-auto my-6 w-48 h-48 rounded-2xl bg-white p-3 border border-[#522E78]/10">
+                  <img src={card.qr} alt={`${card.title} QR code`} className="w-full h-full object-contain" />
+                </div>
+                <a
+                  href={card.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 font-bold text-white transition-opacity hover:opacity-90"
+                  style={{ background: '#522E78' }}
+                >
+                  {card.action} <ExternalLink size={16} />
+                </a>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* ── 8. SOCIAL MEDIA SECTION ── */}
       <section className="py-24 px-6" style={{ background: '#FAF9FE' }}>
         <div className="max-w-6xl mx-auto">
@@ -563,23 +630,87 @@ export default function Home() {
         </div>
       </section>
 
+      {/* ── DONATION SECTION ── */}
+      <section className="py-24 px-6 bg-white">
+        <div className="max-w-5xl mx-auto">
+          <div className="text-center mb-12">
+            <span className="text-sm font-bold tracking-[0.2em] uppercase" style={{ color: '#832DCE' }}>
+              Support the Mission
+            </span>
+            <h2 className="text-4xl md:text-5xl font-extrabold text-[#1F2A44] mt-3">
+              Donate to Inspire Lupus India
+            </h2>
+          </div>
+
+          <div className="rounded-[2.5rem] p-8 md:p-12 border border-[#522E78]/10 shadow-xl"
+            style={{ background: 'linear-gradient(135deg, #FAF9FE 0%, #F3ECFA 100%)' }}>
+            <h3 className="text-2xl md:text-3xl font-extrabold text-center mb-10" style={{ color: '#522E78' }}>
+              INSPIRE LUPUS INDIA FOUNDATION
+            </h3>
+            <div className="grid md:grid-cols-2 gap-x-12 gap-y-6">
+              {[
+                ['DARPAN ID', 'UP/2026/1110165'],
+                ['PAN', 'AACTI6181Q'],
+                ['URN', 'AACTI6181QF2026102'],
+                ['Savings A/C No.', '45284051820'],
+                ['IFS Code', 'SBIN0017614'],
+                ['Bank', 'State Bank of India, (17614) - Triveni Branch, Allahabad'],
+              ].map(([label, value]) => (
+                <div key={label} className="bg-white/80 rounded-2xl px-5 py-4">
+                  <p className="text-xs font-bold uppercase tracking-widest text-[#832DCE] mb-2">{label}</p>
+                  <p className="text-base md:text-lg font-bold text-[#1F2A44] break-words">{value}</p>
+                </div>
+              ))}
+            </div>
+            <div className="mt-8 text-center text-[#374151] leading-relaxed">
+              <p className="font-bold text-[#1F2A44]">State Bank of India, (17614) - TRIVENI BRANCH ALLAHABAD</p>
+              <p>04 KUTCHERY ROAD, ALLAHABAD 211002</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* ── 9. Get Involved ── */}
       <section className="py-32 px-6 relative overflow-hidden" style={{ background: '#832DCE' }}>
         <div className="absolute inset-0 z-0" style={{ background: 'linear-gradient(135deg, #522E78 0%, #832DCE 100%)' }} />
-        <div className="max-w-3xl mx-auto text-center text-white relative z-10">
-          <h2 className="text-4xl md:text-5xl font-bold tracking-tight mb-8">Ready to make an impact?</h2>
-          <p className="text-xl font-medium leading-relaxed mb-10" style={{ color: 'rgba(233,221,248,0.9)' }}>
-            Whether you want to share your journey, volunteer your time, or simply find a place where you belong — there is a seat for you here.
-          </p>
-          <div className="flex flex-col sm:flex-row justify-center gap-6">
-            <button className="bg-white font-bold px-10 py-5 rounded-full text-lg transition-shadow hover:shadow-[0_0_40px_rgba(255,255,255,0.3)]"
-              style={{ color: '#522E78' }}>
-              Share Your Story
-            </button>
-            <button className="text-white font-bold px-10 py-5 rounded-full border-2 text-lg hover:bg-white/10 transition-colors"
-              style={{ borderColor: 'rgba(255,255,255,0.35)' }}>
-              Become a Volunteer
-            </button>
+        <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center text-white relative z-10">
+          <div>
+            <h2 className="text-4xl md:text-5xl font-bold tracking-tight mb-8">Ready to make an impact?</h2>
+            <p className="text-xl font-medium leading-relaxed mb-10" style={{ color: 'rgba(233,221,248,0.9)' }}>
+              Whether you want to share your journey, volunteer your time, or simply find a place where you belong — there is a seat for you here.
+            </p>
+            <div className="flex flex-col sm:flex-row flex-wrap gap-5">
+              <a
+                href="https://forms.gle/juUJLGW849RPDnLWA"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="bg-white text-center font-bold px-8 py-4 rounded-full text-lg transition-shadow hover:shadow-[0_0_40px_rgba(255,255,255,0.3)]"
+                style={{ color: '#522E78' }}>
+                Share Your Story
+              </a>
+              <a
+                href="https://docs.google.com/forms/d/1EDw6RKLfLvQYrCH3uoAGeiivNsY1cyK9WgXL_oXnnko"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-white text-center font-bold px-8 py-4 rounded-full border-2 text-lg hover:bg-white/10 transition-colors"
+                style={{ borderColor: 'rgba(255,255,255,0.35)' }}>
+                Become a Volunteer
+              </a>
+              <a
+                href="/Pledge.jpeg"
+                download="Inspire-Lupus-India-Pledge.jpeg"
+                className="text-white text-center font-bold px-8 py-4 rounded-full border-2 text-lg hover:bg-white/10 transition-colors"
+                style={{ borderColor: 'rgba(255,255,255,0.35)' }}>
+                Download Pledge
+              </a>
+            </div>
+          </div>
+          <div className="rounded-[2rem] overflow-hidden bg-white p-3 shadow-2xl">
+            <img
+              src="/Pledge.jpeg"
+              alt="Inspire Lupus India pledge"
+              className="w-full max-h-[520px] object-contain rounded-[1.5rem]"
+            />
           </div>
         </div>
       </section>
